@@ -16,8 +16,8 @@ repo's own git history, or a verifiable external source (GitHub/npm for projects
 cannot be sourced, leave a `TODO` and ask.
 *Why:* a CV is a factual document; one fabricated line discredits the rest. Where a value is
 inferred (Ocado transition months, skills placed on inferred roles, TypeScript on the client
-Astro sites) it carries a `TODO` saying so. *Check:* review; open `TODO`s are tracked in
-[tasks.md](tasks.md).
+Astro sites) it carries a `TODO` saying so. *Check:* review; open `TODO`s are tracked as
+[issues](https://github.com/pearpages/cv/issues).
 
 **P2. `src/data/cv.ts` is the single source of content; `src/lib/derive.ts` is pure.** Nothing is
 restated elsewhere, and no derivation mutates the imported data or memoises at module scope.
@@ -184,6 +184,6 @@ every deploy drops the custom domain. *Check:* review.
 ## Process
 
 **P29. Knowledge lives in its file.** How to work → `AGENTS.md`; rules → here; how it is
-built → `architecture.md`; why → an ADR; work → `tasks.md`; risk → `security.md`.
+built → `architecture.md`; why → an ADR; work → GitHub Issues; risk → `security.md`.
 *Why:* a session log in the agent file hides decisions from the next person.
 [ADR-0001](docs/adr/0001-project-knowledge-files.md)
